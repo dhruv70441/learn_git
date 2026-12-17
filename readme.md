@@ -1,9 +1,5 @@
-<<<<<<< HEAD
-## welcome to git
-=======
-## hello everyone
->>>>>>> main
-
+## This is a readme file 
+-it contains metadata about project.
 - adding this from feature-branch
 - adding this to try git push after runing git push -u origin feature-branch
 - again adding this to try git push after runing git push -u origin feature-branch
